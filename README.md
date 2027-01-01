@@ -7,10 +7,10 @@
 ## Installation
 
 ```bash
-pip install git+https://github.com/chriso345/smallblind.git 
-```
+uv add smallblind
 
----
+pip install smallblind
+```
 
 ## Usage
 
@@ -74,16 +74,7 @@ report.warnings     # ["colors 0 and 1 are hard to distinguish under deuteranopi
 
 ### Jupyter Notebooks
 
-Every image-producing function in smallblind (`sb.simulate`, `sb.simulate_image`, `sb.simulate_figure`, `sb.compare`) returns a plain `PIL.Image`, which Jupyter renders inline automatically.
+Every image-producing function in smallblind (`sb.simulate`, `sb.simulate_image`, `sb.simulate_figure`, `sb.compare`) returns a `PIL.Image`, which Jupyter renders inline automatically.
 
 ```python
 import smallblind as sb
-
-sb.compare("chart.png", cvd="common")  # renders inline, no extra imports needed
-```
-
----
-
-## License
-
-Licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
